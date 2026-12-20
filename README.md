@@ -14,9 +14,6 @@ python3 -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Portal result
-
-14 plays on GamePix in the 30 days checked on 2026-12-20.
 
 ## Notes
 
